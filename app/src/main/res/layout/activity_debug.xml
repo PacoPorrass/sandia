@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#111827">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="56dp"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:background="#1A56DB" android:paddingHorizontal="12dp">
+        <ImageButton android:id="@+id/btn_debug_back"
+            android:layout_width="44dp" android:layout_height="44dp"
+            android:src="@drawable/ic_arrow_back"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:tint="#FFFFFF" android:contentDescription="Volver"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="🔍 Diagnóstico compartidas"
+            android:textSize="16sp" android:textColor="#FFFFFF" android:textStyle="bold"
+            android:layout_marginStart="8dp"/>
+        <Button android:id="@+id/btn_debug_run"
+            android:layout_width="wrap_content" android:layout_height="36dp"
+            android:text="Probar" android:textSize="13sp"
+            android:backgroundTint="#FFFFFF" android:textColor="#1A56DB"/>
+    </LinearLayout>
+
+    <TextView android:id="@+id/tv_debug_status"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Pulsa PROBAR para consultar la API"
+        android:textSize="13sp" android:textColor="#9CA3AF"
+        android:padding="12dp"/>
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1">
+        <TextView android:id="@+id/tv_debug_output"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="11sp" android:textColor="#D1FAE5"
+            android:fontFamily="monospace" android:padding="12dp"
+            android:lineSpacingExtra="4dp"/>
+    </ScrollView>
+
+</LinearLayout>

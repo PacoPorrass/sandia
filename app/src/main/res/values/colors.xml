@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fondo principal blanco/gris muy claro -->
+    <color name="bg_dark">#F0F4F8</color>
+    <color name="bg_surface">#FFFFFF</color>
+    <color name="bg_elevated">#E8EEF5</color>
+    <!-- Azul corporativo fuerte y legible -->
+    <color name="accent_blue">#1A56DB</color>
+    <color name="accent_blue_dim">#DBEAFE</color>
+    <!-- Textos oscuros de alto contraste -->
+    <color name="text_primary">#111827</color>
+    <color name="text_secondary">#4B5563</color>
+    <color name="text_hint">#9CA3AF</color>
+    <color name="error_red">#DC2626</color>
+    <color name="white">#FFFFFF</color>
+    <color name="divider">#D1D5DB</color>
+    <!-- Color especial para carpetas compartidas -->
+    <color name="shared_tint">#7C3AED</color>
+    <color name="shared_dim">#EDE9FE</color>
+    <!-- Color para carpetas fijadas -->
+    <color name="pinned_bg">#FFF7ED</color>
+    <color name="pinned_border">#F97316</color>
+    <color name="pinned_tint">#EA580C</color>
+</resources>
